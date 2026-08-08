@@ -1,0 +1,14 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Test') {
+            steps {
+                echo 'Hello from Jenkins!'
+                sh 'echo "Running on $(hostname)"'
+                sh 'echo "Current directory: $(pwd)"'
+                sh 'git --version'
+            }
+        }
+    }
+}
